@@ -1,21 +1,20 @@
 Welcome to the nussknacker wiki!
 
+# Designer guide
+
+## Add design
+
+Just click "New page", fill fields and save page.
+
 # Developer guide
 
-## Add nested page
+## Move page to nested dir
 
-To add nested page you need to:
-* git clone git@github.com:TouK/nussknacker.wiki.git
-* cd some_nested_dir
-* touch SomePage.md
-* git commit -m "Added SomePage.md" -a
-* git push
-
-## Regenerate sidebar
-
-To regenerate sidebar on the right you need to:
+You need to:
 * git clone git@github.com:TouK/nussknacker.wiki.git
 * cd nussknacker.wiki
+* git mv SomePage.md nested_dir/
 * ./mk_index.py
-* git commit -m "Regenerated sidebar" -a
+* git add .
+* git commit -m "Reorganized pages structure"
 * git push
