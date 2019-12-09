@@ -1,1 +1,1 @@
-Welcome to the nussknacker wiki!
+This is a root page of all prepared designs
