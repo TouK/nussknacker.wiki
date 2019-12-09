@@ -1,12 +1,12 @@
 Welcome to the nussknacker wiki!
 
-## Designer guide
+## Designer's guide
 
 ### Add design
 
 Just click "New page", fill fields and save page.
 
-## Developer guide
+## Developer's guide
 
 ### Move page to nested dir
 
