@@ -1,14 +1,14 @@
 Welcome to the nussknacker wiki!
 
-# Designer guide
+## Designer guide
 
-## Add design
+### Add design
 
 Just click "New page", fill fields and save page.
 
-# Developer guide
+## Developer guide
 
-## Move page to nested dir
+### Move page to nested dir
 
 You need to:
 * git clone git@github.com:TouK/nussknacker.wiki.git
